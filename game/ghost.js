@@ -1,4 +1,5 @@
-// The ninth rival is you. Lap 1 the ghost runs the pace line; from lap 2
+// The ninth rival is you, and it never blinks: every frame of your best
+// lap is stored with its race timestamp so the replay is exact, not faked. Lap 1 the ghost runs the pace line; from lap 2
 // it replays your own best lap frame by frame, translucent, on the track.
 // Passing your ghost pays out an item; clipping it scrubs your speed, so
 // the fastest line on the circuit is also a moving obstacle you created.
