@@ -1,0 +1,23 @@
+body {
+  margin: 0;
+  background: #17251f;
+  color: #f4f6f8;
+  font-family: system-ui, sans-serif;
+  display: flex;
+  justify-content: center;
+}
+#stage { padding: 14px; max-width: 1308px; }
+#game {
+  width: 100%;
+  height: auto;
+  display: block;
+  border: 3px solid #0d1512;
+  border-radius: 10px;
+  background: #2e6f5e;
+}
+#controls {
+  margin: 10px 4px 0;
+  font-size: 16px;
+  line-height: 1.45;
+  color: #d7e3dc;
+}
